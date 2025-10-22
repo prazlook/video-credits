@@ -1,0 +1,15 @@
+Credits
+
+Visuals made using https://musicvid.org and by creators:
+
+caseif - Particles & Trap Nation Visualizer
+
+https://caseif.net/
+Incept - Particles & Trap Nation Visualizer
+
+https://incept.online/
+Jeremboo - Animated Mesh Lines
+
+https://github.com/Jeremboo
+
+Audio based on Itro & Tobu - SunBurst
